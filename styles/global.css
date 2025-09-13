@@ -3,3 +3,46 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+:root {
+  --brand-color: #ef5f4c;
+  --background-color: #ffffff;
+  --surface-color: #f5f5f5;
+  --skeleton-color: #d9d9d9;
+  --shape-transparency: #ffffff91;
+  --text-color-primary: #313131;
+  --text-color-secondary: #6c6c6c;
+  --font-family: "Poppins", sans-serif;
+  --text-lg: bold 32px/125% var(--font-family);
+  --text: 16px/150% var(--font-family);
+  --text-md: bold 14px/175% var(--font-family);
+  --text-sm: bold 12px/175% var(--font-family);
+}
+
+body {
+  font: var(--text);
+  color: --text-color-secondary;
+  background-color: var(--background-color);
+  font-family: var(--font-family);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  trasintion: color 0.3s;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: var(--brand-color);
+}
+
+.container {
+  padding-inline: 32px;
+  max-width: 1280px;
+  margin-inkline: auto;
+}
+
+.bg-surface-color {
+  background-color: var(--surface-color);
+}
