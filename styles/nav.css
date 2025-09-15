@@ -11,7 +11,6 @@ nav ul {
   align-items: center;
   padding-block: 8px;
   gap: 24px;
-  list-style: none;
 }
 
 nav ul li:last-child img {
