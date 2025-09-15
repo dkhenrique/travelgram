@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/preview-travelgram.png" alt="Preview do Travelgram" style="max-width: 100%; border-radius: 12px; box-shadow: 0 2px 8px #0001; margin-bottom: 24px;" />
+  <img src="https://github.com/dkhenrique/travelgram/blob/main/.github/preview.png" alt="Preview do Travelgram" style="max-width: 100%; border-radius: 12px; box-shadow: 0 2px 8px #0001; margin-bottom: 24px;" />
 </div>
 
 # Travelgram
