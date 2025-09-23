@@ -1,12 +1,12 @@
 .photo-gallery {
-  padding-block: 24px;
-  gap: 24px;
-  display: flex;
-  flex-wrap: wrap;
+	padding-block: 24px;
+	gap: 24px;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(286px, 1fr));
 }
 
 .photo img {
-  width: 286px;
-  height: 286px;
-  object-fit: cover;
+	width: 100%;
+	height: auto;
+	object-fit: cover;
 }

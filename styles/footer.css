@@ -1,13 +1,18 @@
 footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-block: 24px;
-  font: var(--text-md);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding-block: 24px;
+	font: var(--text-md);
+
+	@media (width <= 48rem) {
+		flex-direction: column;
+		gap: 16px;
+	}
 }
 
 footer ul {
-  display: flex;
-  align-items: center;
-  gap: 16px;
+	display: flex;
+	align-items: center;
+	gap: 16px;
 }
